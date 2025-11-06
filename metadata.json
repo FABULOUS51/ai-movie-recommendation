@@ -1,0 +1,5 @@
+{
+  "name": "CineSuggest AI",
+  "description": "An AI-powered application to get personalized movie and TV series recommendations. Browse categories, search for titles, get suggestions based on your mood, and keep a list of everything you've watched.",
+  "requestFramePermissions": []
+}
